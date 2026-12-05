@@ -1,0 +1,20 @@
+{
+  "name": "policyuniverse",
+  "package": "policyuniverse",
+  "version": "1.0.0",
+  "title": "مكتبة policyuniverse — مكتبة policyuniverse للغة APL للغة APL",
+  "description": "مكتبة policyuniverse للغة APL. كلمات عربية للغة APL تلف حزمة policyuniverse.",
+  "entry": "policyuniverse_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "policyuniverse"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "policyuniverse"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-policyuniverse"
+}
